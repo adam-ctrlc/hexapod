@@ -25,3 +25,6 @@ logs
 
 # Knowledge graph of the code
 graphify-out
+
+# Design notes stay on this computer
+DESIGN.md
